@@ -9,8 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@formant/data-sdk": "^0.0.98",
-    "@formant/ui-sdk": "^0.0.26",
+    "@formant/data-sdk": "^1.359.8",
+    "@formant/ui-sdk": "^0.0.65",
     "@react-three/fiber": "^8.6.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
